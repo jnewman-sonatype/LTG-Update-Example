@@ -89,6 +89,7 @@ ASTreeView-control-NC-1.0,Banned
 ASWF-Digital-Assets-1.0,Liberal
 ASWF-Digital-Assets-1.1,Liberal
 ATOSL-1.0,Liberal
+ATOSL-UNSPECIFIED,Liberal
 ATP-OfficeComponent-EULA,Commercial
 ATR-ESL-0.6,Weak Copyleft
 ATT,Non Standard
@@ -212,12 +213,15 @@ Artistic-1.0-Perl,Weak Copyleft
 Artistic-1.0-cl8,Weak Copyleft
 Artistic-2.0,Weak Copyleft
 Artistic-UNSPECIFIED,Weak Copyleft
+Artistic-dist,Weak Copyleft
+Aspell-RU,Liberal
 Astoria-Solutions-TAC,Commercial
 Astro-UI-Fair-Use-License,Liberal
 Athento-Shared-Source-License,Commercial
 Atlassian-3.0-EULA,Commercial
 Atlassian-Cloud-TOS-RD08062019,Commercial
 Atlassian-Customer-Agreement,Commercial
+Atlassian-Customer-Agreement-ED10152024,Commercial
 Atlassian-SLA-ED08012023,Commercial
 Atlassian-SLA-UNSPECIFIED,Commercial
 Audioburst-Publishers-Terms-RD06082020,Liberal
@@ -233,6 +237,7 @@ AutomationML-Engine-PL-2.0,Commercial
 Autonoma-AutoVerse-EULA,Banned
 AvePoint-TOU,Commercial
 AveoTrade-CMS-TAC-RD02152017,Commercial
+Awali-db-Mapping-MLA,Commercial
 Axiona-NC-License,Banned
 AxonIQ-Open-Source-LA-1.0,Commercial
 Azul-Builds-ZC-OpenJDK-TOU,Liberal
@@ -247,6 +252,7 @@ BBS-PDM-PE-License,Liberal
 BCL-EULA,Commercial
 BLOOMChat-176B-License-1.0,AI-ML
 BODL-1.0,Weak Copyleft
+BODL-UNSPECIFIED,Weak Copyleft
 BOS-TopLogic-1.0,Commercial
 BOSL-1.0,Weak Copyleft
 BOSL-UNSPECIFIED,Weak Copyleft
@@ -260,6 +266,7 @@ BSD-2-Clause-NetBSD,Liberal
 BSD-2-Clause-Patent,Liberal
 BSD-2-Clause-Views,Liberal
 BSD-2-Clause-first-lines,Liberal
+BSD-2-Clause-pkgconf-disclaimer,Liberal
 BSD-3-Clause,Liberal
 BSD-3-Clause-Attribution,Liberal
 BSD-3-Clause-Clear,Liberal
@@ -586,6 +593,7 @@ ChatGLM-6B-License,AI-ML
 ChatGLM2-6B-License,AI-ML
 ChatGLM3-6B-License,AI-ML
 ChatYuan-Large-v2-License,Banned
+Chemaxon-Software-EULA-MD012023,Commercial
 Chili-License-Terms,Banned
 Chilkat-Software-License,Commercial
 ChilliCream-1.0,Liberal
@@ -690,6 +698,7 @@ Crossword,Liberal
 Crowley-License-1.0,Non Standard
 Crypteron-License,Commercial
 Crypteron-TOS,Commercial
+CryptoSwift,Liberal
 CrystalStacker,Liberal
 Cube,Liberal
 Cultural-arts-ffr-nffc-Licence,Banned
@@ -767,6 +776,7 @@ DevExtreme-NC-EULA,Banned
 DevSmsTool-VS-EULA,Liberal
 Devart-LinqConnect-EULA,Commercial
 Devart-dotConnect-Provider-LA,Commercial
+DevsDoCode-a4f-local-SLA,Banned
 DidiSoft-EULA,Commercial
 Digimarc-MSDK-PM-EULA,Banned
 Digimarc-Software-EULA,Banned
@@ -934,6 +944,7 @@ FSFAP,Liberal
 FSFAP-no-warranty-disclaimer,Liberal
 FSFUL,Liberal
 FSFULLR,Liberal
+FSFULLRSD,Liberal
 FSFULLRWD,Liberal
 FSL-1.0-Apache-2.0,Liberal
 FSL-1.0-MIT,Liberal
@@ -998,6 +1009,7 @@ FunASR-Model-OSL-1.0,AI-ML
 FunASR-Model-OSL-1.1,AI-ML
 Fundacao-Champalimaud-Megabouts-NC-RAUSL-TOU,Banned
 FundsXpress-License,Liberal
+Funnut-License,Banned
 Furuseth,Liberal
 FusionCharts-SLA,Commercial
 Fyber-SDK-LA-RD092018,Commercial
@@ -1059,6 +1071,7 @@ GSBase-SL-1.0,Liberal
 GTRC-GPULA,Banned
 GUST-FONT-LICENSE,Liberal
 Galadriel-CSS-Nenyr-LA-ED06282024,Commercial
+Game-Programming-Gems,Liberal
 Gapotchenko-Eazfuscator-.NET-EULA,Commercial
 Gatling-Enterprise-CL,Commercial
 Gatling-Highcharts-License,Commercial
@@ -1419,6 +1432,7 @@ Jibble-COMMERCIAL-License,Commercial
 Jlex-License,Liberal
 Jodit-License,Commercial
 JoinedSystems-CL-RD05072020,Commercial
+Joshuah-Rainstar-Gratis-PL,Non Standard
 JourneyMap-API-License,Liberal
 JoyPixels-Free-LA-6.0,Banned
 JoyPixels-Premium-LA-6.0,Commercial
@@ -1471,6 +1485,7 @@ Kochava-TOS-RD10162018,Commercial
 Kodeko-Studios-PL,Banned
 Kohaku-License-1.0,AI-ML
 Koloboke-Compile-License,Commercial
+Kombucha-License,Non Standard
 Konamiman-License,Liberal
 KoolPHP-UI-Professional-EULA-RD01012015,Weak Copyleft
 Kordata-Development-EULA,Banned
@@ -1538,6 +1553,7 @@ Latex2e,Weak Copyleft
 Latex2e-translated-notice,Weak Copyleft
 LeanSentry-TOU,Commercial
 Leisoft-License-0.1.0,Banned
+Leisoft-License-UNSPECIFIED,Banned
 Lemur-LA,Liberal
 Leptonica,Liberal
 Lexxmt-Geeos-TOU,Banned
@@ -1563,6 +1579,7 @@ Liquid-Controls-Source-Code-License,Liberal
 LittleDog-SLA-09092023,Commercial
 Live-Captions-.com-LA,Liberal
 LiveKit-Cloud-TOS-UD09242024,Commercial
+LiveKit-Cloud-TOS-UNSPECIFIED,Commercial
 Llama-2-CLA,AI-ML
 Llama-3-8B-Badboy-SRLA-vRD08262024,Banned
 Llama-3-CLA,AI-ML
@@ -1630,6 +1647,7 @@ MIT-with-Commons-Clause-1.0,Liberal
 MIT-with-Commons-Clause-UNSPECIFIED,Liberal
 MIT-with-Django-Cythonizer-UD,Liberal
 MIT-with-No-Resale-Clause,Liberal
+MIT-with-VibrationVIEW-Attribution,Liberal
 MIT-with-fmt-exception,Liberal
 MITNFA,Liberal
 MITRE-CVWL,Weak Copyleft
@@ -1839,6 +1857,8 @@ Martin-Birgmeier,Liberal
 MartiniWare,Non Standard
 MatchWare-MeetingBooster-TOS,Commercial
 MathWorks-Cloud-RAL,Liberal
+Matplotlib-LA-1.3.0-Prior,Liberal
+Matplotlib-LA-1.3.0-and-after,Liberal
 Matvei-Kostenko-PyInfinity-License,Commercial
 Mave-Technologies-License,Commercial
 Mavidian-DataConveyer-Software-EULA,Commercial
@@ -1866,6 +1886,7 @@ Meta-SL-2024-1,Liberal
 Metaeffekt-UL-1.0,Commercial
 Metaeffekt-UL-1.1,Commercial
 Metaplex-NFT-OSL-1.0,Liberal
+Metaplex-NFT-OSL-UNSPECIFIED,Liberal
 Microblink-TOU-1.0,Commercial
 Microblink-TOU-1.1,Commercial
 Microblink-TOU-1.2,Commercial
@@ -1874,6 +1895,7 @@ Microsoft-Services-Agreement,Banned
 Microstar-AElfred-License,Liberal
 MigratoryData-DLA,Commercial
 Miku-Saimoe-PL-1.0,Non Standard
+Millicast-SDK-LA-UD05182021,Commercial
 Milton-Webdav-Server-Library-Java-EULA,Commercial
 MindFusion-LLC-EULA,Commercial
 MiniCPM-MCLA-1.0,AI-ML
@@ -1975,8 +1997,11 @@ NPM-UNLICENSED,Liberal
 NPOSL-3.0,Weak Copyleft
 NQuotes-LA-RD11242016,Commercial
 NRL,Liberal
+NRTL-NC-License,Banned
+NTIA-PD,Liberal
 NTP,Liberal
 NTP-0,Liberal
+NTV360-PL,Commercial
 NUnit-License,Liberal
 NVIDIA-AI-Foundation-MCLA,AI-ML
 NVIDIA-CMLA-v08232024,AI-ML
@@ -2236,6 +2261,7 @@ Oracle-BCLA,Commercial
 Oracle-Developer-Tools-for-VisualStudio.NET-DLT,Commercial
 Oracle-FUTC-RD10082018,Commercial
 Oracle-FUTC-UNSPECIFIED,Commercial
+Oracle-GFTC,Commercial
 Oracle-NFTC-RD09122021,Commercial
 Oracle-NFTC-UNSPECIFIED,Commercial
 Oracle-OTN,Banned
@@ -2357,6 +2383,7 @@ Progress-Telerik-Reporting-EULA,Commercial
 Proprietary-Clause,Banned
 Prosperity-Public-License-3.0.0,Banned
 Prosperity-Public-License-UNSPECIFIED,Banned
+Protify-License,AI-ML
 Prov-GigaPath-License-Terms,Banned
 ProximusTech-Liberty-Flag-1.0,Weak Copyleft
 PubMatic-RN-OpenWrap-SDK-License,Commercial
@@ -2559,13 +2586,16 @@ SS-Meyvn-PLA,Banned
 SSH-OpenSSH,Liberal
 SSH-short,Liberal
 SSSL,Liberal
+STPUL-1.0,Banned
 STuF-Software-License,Banned
 SUBLIME-TEXT-EULA,Commercial
+SUL-1.0,Banned
 SUN-LEL,Commercial
 SUN-Project-JXTA-SL,Liberal
 SUN-SLA-and-ENTITLEMENT-for-SOFTWARE,Commercial
 SWL,Liberal
 SaaS-TOS,Commercial
+Safentic-SDK-Commercial-LA,Commercial
 Sahha-SDK-LA-1.0,Commercial
 Sahha-SDK-LA-UNSPECIFIED,Commercial
 Salesforce-TOU-RD04152022,Liberal
@@ -2633,11 +2663,14 @@ Signiant-SDK-LA-RD08012022,Commercial
 SimPL-2.0,Copyleft
 Simian-SLA,Commercial
 Simple-AI-License-1.0,Banned
+Simple-AI-License-UNSPECIFIED,Banned
 Simple-Non-Code-License-1.10.0,Banned
 Singapore-ODL-1.0,Liberal
 Singapore-ODL-UNSPECIFIED,Liberal
 Sitecore-Marketplace-TOU,Liberal
 Sitecore-MyGet-LA,Commercial
+Skoda-AL-EULA-1.0,Banned
+Skoda-AL-EULA-1.1,Banned
 Skype-EULA-RD012011,Banned
 Skywork-13B-Model-CL,AI-ML
 Sleepycat,Copyleft
@@ -2736,6 +2769,7 @@ SysSurge-AS-Slazure-Light-Edition-EULA-2.0,Commercial
 T-Mobile-License,Commercial
 TAO71-License-111,AI-ML
 TAPR-OHL-1.0,Liberal
+TATA-Tele-Business-License,Commercial
 TCL,Liberal
 TCP-wrappers,Liberal
 TEC-IT-SLT-05212014,Commercial
@@ -2878,6 +2912,8 @@ Unified-Automation-SLA-2.8,Commercial
 Univocity-LA,Commercial
 UnixCrypt,Liberal
 Unlicense,Liberal
+Unlicense-libtelnet,Liberal
+Unlicense-libwhirlpool,Liberal
 VALJOGen-License,Liberal
 VANDERBILT-UNIVERSITY-EULA,Banned
 VCLST-1.0,Commercial
@@ -2899,6 +2935,7 @@ Valassis-SDK-TOU,Commercial
 VelocityDB-Inc-EULA,Commercial
 Veloxity-TOU,Commercial
 Ventis-LRL-12272020,Weak Copyleft
+Ventis-LRL-UNSPECIFIED,Weak Copyleft
 Verbalized-Rebus-DLA-UD07302024,Banned
 Vergosity-License,Liberal
 Verifai-GTAC-DPA-LV06072021,Commercial
@@ -3068,6 +3105,8 @@ Zimbra-1.4,Weak Copyleft
 Zlib,Liberal
 Zoho-ManageEngine-App-Manager-EULA,Commercial
 Zoom-API-License-TOU-UD06262023,Commercial
+Zoom-API-License-TOU-UD07162025,Commercial
+Zoom-API-License-TOU-UNSPECIFIED,Commercial
 Zoom-Video-SDK-TOS-UD09262023,Commercial
 Zoom-Video-SDK-TOS-UNSPECIFIED,Commercial
 ZoomCharts-EULA-2.3,Commercial
@@ -3083,6 +3122,7 @@ any-OSI,Liberal
 any-OSI-perl-modules,Liberal
 arcan.ai-NC-OSL,Banned
 bHaptics-SDK-LA-UD11082024,Commercial
+bHaptics-SDK-LA-UNSPECIFIED,Commercial
 bcrypt-Solar-Designer,Liberal
 blessing,Non Standard
 bpmn-io-License,Commercial
@@ -3129,6 +3169,8 @@ jGuru-Europe-Corporate-SL-2.0,Liberal
 jMEs-BSD-License,Liberal
 jMock-License,Liberal
 jOOQ-License,Commercial
+jove,Liberal
+libpng-1.6.35,Liberal
 libpng-2.0,Liberal
 libselinux-1.0,Liberal
 libtiff,Liberal
@@ -3136,11 +3178,13 @@ libutil-David-Nugent,Liberal
 lsof,Liberal
 magaz,Liberal
 mailprio,Liberal
+man2html,Liberal
 ml5-.js-1.0,Liberal
 mpi-permissive,Liberal
 mpich2,Liberal
 mplus,Liberal
 mtiks-LLC-Legal-TAC-RD05202014,Commercial
+ngrep,Liberal
 nopCommerce-PL-3.0,Copyleft
 p5play-Personal-License,Banned
 pdir-Contao-Theme-License,Commercial
