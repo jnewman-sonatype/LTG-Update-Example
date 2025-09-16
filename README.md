@@ -1,4 +1,4 @@
-#LTG-Update-Example
+## LTG-Update-Example
 
 A git repo to demonstrate one possible way of managing updating IQ Server License Threat Groups while maintaining custom changes.
 
