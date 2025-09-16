@@ -15,6 +15,7 @@ ACSL-UNSPECIFIED,Banned
 ADG-License,Commercial
 ADIC-RigoChat-NC-LA-RD01152025,Banned
 ADIC-UPM-MEL-NC-LA-RD05232025,Banned
+ADIC-UPM-MEL-NC-LA-UNSPECIFIED,Banned
 ADOBE-PC-SLA,Liberal
 AEL-CM-AO-1.1,Liberal
 AEL-CM-AT-1.1,Liberal
@@ -87,6 +88,7 @@ ASTreeView-control-Commercial-1.0,Liberal
 ASTreeView-control-NC-1.0,Banned
 ASWF-Digital-Assets-1.0,Liberal
 ASWF-Digital-Assets-1.1,Liberal
+ATOSL-1.0,Liberal
 ATP-OfficeComponent-EULA,Commercial
 ATR-ESL-0.6,Weak Copyleft
 ATT,Non Standard
@@ -244,6 +246,7 @@ BB3-LA,Banned
 BBS-PDM-PE-License,Liberal
 BCL-EULA,Commercial
 BLOOMChat-176B-License-1.0,AI-ML
+BODL-1.0,Weak Copyleft
 BOS-TopLogic-1.0,Commercial
 BOSL-1.0,Weak Copyleft
 BOSL-UNSPECIFIED,Weak Copyleft
@@ -562,6 +565,7 @@ Caldera,Liberal
 Caldera-no-preamble,Liberal
 Callback-Tech-EULA,Commercial
 Camellia-License-1.0,Banned
+Camellia-License-UNSPECIFIED,Banned
 Camunda-1.0,Commercial
 CanvasXpress-ULA,Banned
 Capgemini-Technology-Services-License,Liberal
@@ -706,6 +710,7 @@ D-Zlib,Liberal
 D3X-Systems-Software-EULA-RD09272018,Commercial
 DARJYO-License-1.0,Banned
 DBAD,Non Standard
+DBEL-1.1,AI-ML
 DBPool-License,Liberal
 DBS-VGP-LA,Commercial
 DBS-WebBridge-LA,Commercial
@@ -741,6 +746,7 @@ Databricks-OML-UNSPECIFIED,AI-ML
 Datalogics-EULA,Banned
 Day-Specification-License,Liberal
 DbCL-1.0,Liberal
+DealerTower-PL,Banned
 Debian-reportbug-License,Liberal
 Deci-Infery-License,Banned
 DeciLM-License-1.0,AI-ML
@@ -765,6 +771,7 @@ DidiSoft-EULA,Commercial
 Digimarc-MSDK-PM-EULA,Banned
 Digimarc-Software-EULA,Banned
 Digisoft-Playmigo-TOS-RD05122017,Commercial
+Digitrans-CLA-1.0,Liberal
 Disney-TOU,Banned
 Disqus-TOS,Commercial
 Ditto-BL,Commercial
@@ -787,6 +794,8 @@ DotMailer-SDK-LA,Commercial
 DotNetMath-SLA,Commercial
 DotNetify-Testing-EULA,Commercial
 Dotseqn,Liberal
+Dr-Watt-License-2.0,Banned
+Dr-Watt-License-3.0,Banned
 DreamFace-OL,Liberal
 DreamFactory-TOU,Commercial
 Dropbox-Developer-TOC,Commercial
@@ -848,6 +857,7 @@ EVVA-License,Liberal
 EXAClient-License-Terms-112021,Commercial
 EXAClient-License-UNSPECIFIED,Commercial
 EXAONE-AI-MLA-NC-1.1,Banned
+EXAONEPath-AI-MLA-NC-1.0,Banned
 Eagle-Enterprise-License-Terms,Commercial
 Eagle-License-Terms,Liberal
 EasyUI-JQuery-software-CL,Commercial
@@ -1053,8 +1063,10 @@ Gapotchenko-Eazfuscator-.NET-EULA,Commercial
 Gatling-Enterprise-CL,Commercial
 Gatling-Highcharts-License,Commercial
 Gdal-RevisedEPSG-License-V03222007,Liberal
+Geeklab-SDK-EULA,Commercial
 GemBox-EULA,Commercial
 GenBio-AI-CLA,Banned
+Genentech-NC-SL-1.0,Banned
 General-SQL-Parser-License-Agreement-RD08152018,Commercial
 Generic-Copyleft-Clause,Copyleft
 Generic-Liberal-Clause,Liberal
@@ -1181,6 +1193,7 @@ Happy-Bunny-License-MIT-Variant,Non Standard
 Happy-License,Liberal
 HaskellReport,Liberal
 Hatiolab-EULA,Commercial
+Haze-License-1.0,Banned
 Hazelcast-CL-1.0,Liberal
 Hazelcast-CL-UNSPECIFIED,Liberal
 HeerlijkeHeer-Cringelord-EULA,Banned
@@ -1338,6 +1351,7 @@ Intel-Developer-Tools-EULA-UNSPECIFIED,Non Standard
 Intel-Developer-Tools-EULA-V042023,Commercial
 Intel-Developer-Tools-EULA-V082024,AI-ML
 Intel-Developer-Tools-EULA-V102021,Commercial
+Intel-Research-Use-LA,Banned
 Intel-Simplified-SL-RD012017,Commercial
 Intel-Simplified-SL-RD012018,Commercial
 Intel-Simplified-SL-RD022020,Commercial
@@ -1523,6 +1537,7 @@ Laavor-Software-License,Commercial
 Latex2e,Weak Copyleft
 Latex2e-translated-notice,Weak Copyleft
 LeanSentry-TOU,Commercial
+Leisoft-License-0.1.0,Banned
 Lemur-LA,Liberal
 Leptonica,Liberal
 Lexxmt-Geeos-TOU,Banned
@@ -1547,6 +1562,7 @@ Linux-man-pages-copyleft-var,Weak Copyleft
 Liquid-Controls-Source-Code-License,Liberal
 LittleDog-SLA-09092023,Commercial
 Live-Captions-.com-LA,Liberal
+LiveKit-Cloud-TOS-UD09242024,Commercial
 Llama-2-CLA,AI-ML
 Llama-3-8B-Badboy-SRLA-vRD08262024,Banned
 Llama-3-CLA,AI-ML
@@ -1576,6 +1592,7 @@ MATERNA-GmbH,Liberal
 MATTR-Pi-SDK-TLA-UD12162024,Banned
 MATTR-VSF-SDK-LA-UD11112021,Banned
 MCL-Name-Comparison-EULA,Commercial
+MCN-telecom-CallLogDB-Proprietary-IUL,Banned
 MESCIUS-ActiveReports-.NET-EULA-UD11012023,Commercial
 MESCIUS-ActiveReportsJS-EULA-UD11012023,Commercial
 MESCIUS-ComponentOne-EULA-UD11012023,Commercial
@@ -1616,6 +1633,7 @@ MIT-with-No-Resale-Clause,Liberal
 MIT-with-fmt-exception,Liberal
 MITNFA,Liberal
 MITRE-CVWL,Weak Copyleft
+MITxperts-GmbH-License,Liberal
 MMIXware,Commercial
 MMSR-LLC-MapVida-TOU,Banned
 MNPL,Banned
@@ -1847,6 +1865,7 @@ Meta-PT-SDK-LA-UNSPECIFIED,Commercial
 Meta-SL-2024-1,Liberal
 Metaeffekt-UL-1.0,Commercial
 Metaeffekt-UL-1.1,Commercial
+Metaplex-NFT-OSL-1.0,Liberal
 Microblink-TOU-1.0,Commercial
 Microblink-TOU-1.1,Commercial
 Microblink-TOU-1.2,Commercial
@@ -1858,6 +1877,7 @@ Miku-Saimoe-PL-1.0,Non Standard
 Milton-Webdav-Server-Library-Java-EULA,Commercial
 MindFusion-LLC-EULA,Commercial
 MiniCPM-MCLA-1.0,AI-ML
+MiniMax-MLA-RD01152025,AI-ML
 Minopy-LA,AI-ML
 Minpack,Liberal
 MirOS,Liberal
@@ -1980,10 +2000,12 @@ NVIDIA-DL-Win-v6.0-To-v6.5,Commercial
 NVIDIA-DL-Win-v7.0-v8.0,Commercial
 NVIDIA-DL-v5.5,Commercial
 NVIDIA-DynPose-100K-License,Banned
+NVIDIA-ISR-DML-MD04112025,AI-ML
 NVIDIA-Nsight-VS-SLA-v5.5-v8.0,Commercial
 NVIDIA-Nsight-VS-UNSPECIFIED,Commercial
 NVIDIA-Open-MLA-UNSPECIFIED,AI-ML
 NVIDIA-Open-MLA-vRD01062025,AI-ML
+NVIDIA-Open-MLA-vRD04282025,AI-ML
 NVIDIA-Open-MLA-vRD06142024,AI-ML
 NVIDIA-SCL-Neuralangelo,Banned
 NVIDIA-SCL-Radio,Banned
@@ -2019,6 +2041,7 @@ Neo-Technology-Partner-DEL,Banned
 NeoDynamic-EULA,Commercial
 Net-SNMP,Liberal
 NetBeez-Free-LA,Commercial
+NetBox-LUL-1.0,Liberal
 Netgrif-CL-1.0,Liberal
 Netgrif-CL-UNSPECIFIED,Liberal
 Neural-Magic-DSCLA-UD11162022,Commercial
@@ -2335,6 +2358,7 @@ Proprietary-Clause,Banned
 Prosperity-Public-License-3.0.0,Banned
 Prosperity-Public-License-UNSPECIFIED,Banned
 Prov-GigaPath-License-Terms,Banned
+ProximusTech-Liberty-Flag-1.0,Weak Copyleft
 PubMatic-RN-OpenWrap-SDK-License,Commercial
 PubNub-SDK-LA,Commercial
 PubNub-TAC-ED05052023,Commercial
@@ -2491,6 +2515,7 @@ SBL-Greek-New-Testament-EULA,Liberal
 SCEA,Liberal
 SDDS-ToolKit-SLA,Liberal
 SDL-Web-Developer-SDA,Commercial
+SE-OSL,Commercial
 SEER-LA,Banned
 SEO-Checker-LA,Commercial
 SERVODROID.COM-SOFTWARE-LICENSE-TERMS,Commercial
@@ -2596,6 +2621,7 @@ Shadowbox-.js-Commercial-1.0,Liberal
 Shadowbox-.js-NC-1.0,Liberal
 SharpDev-AbotX-EULA,Commercial
 Shield-UI-EULA,Commercial
+Shoelace-EcoBytes-EULA,Commercial
 Shotgun-PT-SCL-V07072013,Banned
 Showpad-Developer-TOS,Commercial
 Siaqodb-EULA,Commercial
@@ -2606,6 +2632,7 @@ SigParser-Platform-License-TOS-RD04272021,Commercial
 Signiant-SDK-LA-RD08012022,Commercial
 SimPL-2.0,Copyleft
 Simian-SLA,Commercial
+Simple-AI-License-1.0,Banned
 Simple-Non-Code-License-1.10.0,Banned
 Singapore-ODL-1.0,Liberal
 Singapore-ODL-UNSPECIFIED,Liberal
@@ -2790,6 +2817,7 @@ Trimble-Projectsight-End-User-Terms-1.0,Commercial
 Trimble-Tekla-EULA-RD02012022,Commercial
 TrueDialog-TOS,Commercial
 TrustedQSL,Liberal
+Turing-ITL-EULA,Commercial
 Twilio-SDK-LA-2.0,Liberal
 Twilio-TOS-UD05162025,Commercial
 Twitter-Bootstrap-MVC-7.0,Commercial
@@ -2870,6 +2898,7 @@ Vaccine-1.0,Non Standard
 Valassis-SDK-TOU,Commercial
 VelocityDB-Inc-EULA,Commercial
 Veloxity-TOU,Commercial
+Ventis-LRL-12272020,Weak Copyleft
 Verbalized-Rebus-DLA-UD07302024,Banned
 Vergosity-License,Liberal
 Verifai-GTAC-DPA-LV06072021,Commercial
@@ -2961,6 +2990,7 @@ World-Bank-MCLA,Copyleft
 WorldPay-Developer-TOU,Commercial
 Wout-Ware-EULA,Commercial
 Wsuipa,Liberal
+Wueasy-License,Non Standard
 X11,Liberal
 X11-Style-Lucent,Liberal
 X11-distribute-modifications-variant,Liberal
@@ -3013,7 +3043,9 @@ Yi-Series-Models-LA-2.0,AI-ML
 Yi-Series-Models-LA-UNSPECIFIED,Non Standard
 Yoctopuce-License,Commercial
 Yoti-IDV-SDK-Terms-UD12212021,Commercial
+Yuga-Labs-Glyph-SL-1.0,Liberal
 ZFPL-1.0,Liberal
+ZML-2.0,Liberal
 ZPL-1.0,Liberal
 ZPL-1.1,Liberal
 ZPL-2.0,Liberal
@@ -3035,6 +3067,7 @@ Zimbra-1.3,Weak Copyleft
 Zimbra-1.4,Weak Copyleft
 Zlib,Liberal
 Zoho-ManageEngine-App-Manager-EULA,Commercial
+Zoom-API-License-TOU-UD06262023,Commercial
 Zoom-Video-SDK-TOS-UD09262023,Commercial
 Zoom-Video-SDK-TOS-UNSPECIFIED,Commercial
 ZoomCharts-EULA-2.3,Commercial
@@ -3049,6 +3082,7 @@ amCharts5-Free-Linkware-license,Liberal
 any-OSI,Liberal
 any-OSI-perl-modules,Liberal
 arcan.ai-NC-OSL,Banned
+bHaptics-SDK-LA-UD11082024,Commercial
 bcrypt-Solar-Designer,Liberal
 blessing,Non Standard
 bpmn-io-License,Commercial
